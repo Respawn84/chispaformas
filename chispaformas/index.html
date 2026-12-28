@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14213d">
+<title>Chispaformas</title>
+<link rel="icon" href="img/icono-192.png">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="description" content="Junta tres formas iguales y enciende la noche.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main id="inicio">
+  <h1>Chispaformas</h1>
+  <p>Junta tres formas iguales y enciende la noche.</p>
+  <div id="modos" role="group" aria-label="Dificultad"></div>
+  <p id="detalle" role="status"></p>
+  <div id="lista"></div>
+</main>
+<main id="juego" hidden>
+  <header>
+    <button id="volver">Niveles</button>
+    <h2 id="titulo"></h2>
+    <div class="controles">
+      <button id="musica" aria-label="Música"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></button>
+      <button id="sonido" aria-label="Efectos de sonido"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM17 9q2 3 0 6M20 6q4 6 0 12"/></svg></button>
+    </div>
+  </header>
+  <section id="marcador">
+    <div class="dato"><b id="mov"></b><span>movimientos</span></div>
+    <div id="metas"></div>
+    <div class="dato"><b id="puntos"></b><span>puntos</span></div>
+  </section>
+  <div id="tablero" aria-label="Tablero de juego"><div id="casillas"></div><div id="piezas"></div></div>
+  <p id="aviso" role="status"></p>
+</main>
+<dialog id="final"><h2></h2><p></p><div class="botones"></div></dialog>
+<script type="module" src="juego.js"></script>
+</body>
+</html>
