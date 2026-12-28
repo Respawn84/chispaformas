@@ -20,6 +20,10 @@
   <div id="modos" role="group" aria-label="Dificultad"></div>
   <p id="detalle" role="status"></p>
   <div id="lista"></div>
+  <footer>
+    <button id="instalar" hidden>Instalar como app</button>
+    <a id="novela" target="_blank" rel="noopener" hidden></a>
+  </footer>
 </main>
 <main id="juego" hidden>
   <header>
@@ -39,6 +43,20 @@
   <p id="aviso" role="status"></p>
 </main>
 <dialog id="final"><h2></h2><p></p><div class="botones"></div></dialog>
+<dialog id="aviso-instalar" aria-labelledby="instalar-titulo">
+  <img src="img/icono-192.png" alt="" width="84" height="84">
+  <h2 id="instalar-titulo">Llévate Chispaformas</h2>
+  <ul>
+    <li>Gratis, sin compras</li>
+    <li>Sin anuncios que interrumpan</li>
+    <li>Funciona sin conexión</li>
+    <li>No recoge tus datos</li>
+    <li>Tuyo para siempre</li>
+  </ul>
+  <p id="instalar-pasos"></p>
+  <div class="botones"><button id="instalar-si">Instalar</button><button id="instalar-no" class="suave">Ahora no</button></div>
+</dialog>
 <script type="module" src="juego.js"></script>
+<script type="module" src="pie.js"></script>
 </body>
 </html>

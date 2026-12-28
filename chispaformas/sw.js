@@ -2,7 +2,7 @@
 // nuevo; si la red falla o tarda, usa la copia. No hay versiones que cambiar.
 const COPIA = 'chispaformas';
 const ARCHIVOS = [
-  './', 'index.html', 'estilo.css', 'juego.js', 'logica.js', 'niveles.js', 'efectos.js', 'sonido.js', 'manifest.webmanifest',
+  './', 'index.html', 'estilo.css', 'juego.js', 'logica.js', 'niveles.js', 'efectos.js', 'sonido.js', 'pie.js', 'manifest.webmanifest',
   'img/corazon.png', 'img/estrella.png', 'img/gema.png', 'img/triangulo.png', 'img/circulo.png', 'img/cuadrado.png',
   'img/chispa.png', 'img/roca1.png', 'img/roca2.png', 'img/nube.svg', 'img/icono-180.png', 'img/icono-192.png', 'img/icono-512.png',
 ];
